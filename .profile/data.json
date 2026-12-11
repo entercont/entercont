@@ -1,5 +1,5 @@
 {
- "key": "a70d5535",
+ "key": "a4ca1314",
  "stars": 0,
  "contributions": 19,
  "repos": 4,
@@ -109,9 +109,13 @@
    {
     "c": 0,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
