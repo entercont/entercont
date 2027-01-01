@@ -1,5 +1,5 @@
 {
- "key": "18800f16",
+ "key": "d7877792",
  "stars": 0,
  "contributions": 19,
  "repos": 4,
@@ -109,9 +109,13 @@
    {
     "c": 0,
     "day": 31,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null
   ]
  ],
